@@ -43,9 +43,9 @@ Nigeria
 
 ## Files in This Repository
 
-* `Sales Analysis Dashboard.xlsx` – Excel dashboard file
-* `sales-dashboard.png` – dashboard screenshot image
-  
+Excel Sales_Analysis_Project_Gifty.xlsx – Excel dashboard file
+Screenshot 2026-03-29 155347.png – dashboard screenshot image
+README.md
 
 ## Project Outcome
 This dashboard demonstrates the use of Excel for business performance analysis by transforming sales data into an interactive reporting tool for tracking revenue, profitability, customer trends, and product performance.
